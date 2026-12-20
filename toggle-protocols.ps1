@@ -15,7 +15,7 @@
 
 .NOTES
     Author: Kim Matthews
-    Date: Sept 13, 2024
+    Date: September 08, 2024
     Reference: https://github.com/KimMatthews02/vulnerability-management-program
 #>
 
